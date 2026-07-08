@@ -1,0 +1,8 @@
+{
+  "name": "solve-cloudflare-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Clear Cloudflare in Node.js via the Scrapeless cloud browser (Puppeteer, CDP).",
+  "scripts": { "start": "node examples/cloudflare.mjs" },
+  "dependencies": { "puppeteer-core": "^25.3.0" }
+}
